@@ -1,0 +1,59 @@
+{
+  "brand": "Fiction Tribe",
+  "fonts": [
+    {
+      "label": "Primary",
+      "stack": "Inter`, with fallbacks: `ui-sans-serif, system-ui, sans-serif`."
+    },
+    {
+      "label": "Monospace",
+      "stack": "IBM Plex Mono`, with fallbacks: `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`."
+    },
+    {
+      "label": "Editorial",
+      "stack": "PT Serif`, used for specific editorial accents."
+    }
+  ],
+  "typeScale": [
+    {
+      "role": "Display Hero",
+      "font": "Inter",
+      "size": "48px (3.00rem)",
+      "weight": "800",
+      "lineHeight": "1.1",
+      "letterSpacing": "normal"
+    },
+    {
+      "role": "Section Heading",
+      "font": "Inter",
+      "size": "32px (2.00rem)",
+      "weight": "700",
+      "lineHeight": "1.2",
+      "letterSpacing": "normal"
+    },
+    {
+      "role": "Body",
+      "font": "Inter",
+      "size": "16px (1.00rem)",
+      "weight": "500",
+      "lineHeight": "1.5",
+      "letterSpacing": "normal"
+    },
+    {
+      "role": "Button",
+      "font": "Inter",
+      "size": "14px (0.875rem)",
+      "weight": "500",
+      "lineHeight": "1.2",
+      "letterSpacing": "normal"
+    },
+    {
+      "role": "Mono Label",
+      "font": "IBM Plex Mono",
+      "size": "12px (0.75rem)",
+      "weight": "500",
+      "lineHeight": "1.0",
+      "letterSpacing": "normal"
+    }
+  ]
+}

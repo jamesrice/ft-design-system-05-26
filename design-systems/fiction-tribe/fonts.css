@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap");
+
+:root {
+  --font-primary: Inter`, with fallbacks: `ui-sans-serif, system-ui, sans-serif`.;
+  --font-monospace: IBM Plex Mono`, with fallbacks: `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`.;
+  --font-editorial: PT Serif`, used for specific editorial accents.;
+}

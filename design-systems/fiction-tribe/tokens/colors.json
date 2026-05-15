@@ -1,0 +1,71 @@
+{
+  "brand": "Fiction Tribe",
+  "tokens": [
+    {
+      "group": "Primary",
+      "name": "Background",
+      "value": "#000",
+      "role": "The primary canvas color for all full-screen layouts."
+    },
+    {
+      "group": "Primary",
+      "name": "Foreground",
+      "value": "#FFFFFF",
+      "role": "Primary text and icon color."
+    },
+    {
+      "group": "Interactive",
+      "name": "Interactive Border",
+      "value": "#FFFFFF",
+      "role": "Used for button outlines and active states."
+    },
+    {
+      "group": "Interactive",
+      "name": "Focus Ring",
+      "value": "rgb(59 130 246 / .5)",
+      "role": "Standard focus indicator for accessibility."
+    },
+    {
+      "group": "Neutral Scale",
+      "name": "Neutral 200",
+      "value": "#e5e7eb",
+      "role": "Default border color for structural elements."
+    },
+    {
+      "group": "Neutral Scale",
+      "name": "Neutral 400",
+      "value": "#9ca3af",
+      "role": "Placeholder and secondary text color."
+    },
+    {
+      "group": "Surface & Borders",
+      "name": "Divider",
+      "value": "#e5e7eb",
+      "role": "Used for structural separators."
+    },
+    {
+      "group": "Semantic States",
+      "name": "Success",
+      "value": "#22C55E",
+      "role": "Positive feedback and confirmation states. (derived)"
+    },
+    {
+      "group": "Semantic States",
+      "name": "Warning",
+      "value": "#F59E0B",
+      "role": "Cautionary states and soft warnings. (derived)"
+    },
+    {
+      "group": "Semantic States",
+      "name": "Error / Destructive",
+      "value": "#EF4444",
+      "role": "Destructive actions and validation errors. (derived)"
+    },
+    {
+      "group": "Semantic States",
+      "name": "Info",
+      "value": "#3B82F6",
+      "role": "Neutral informational messaging. (derived)"
+    }
+  ]
+}
